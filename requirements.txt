@@ -1,0 +1,33 @@
+# LangChain and Agent Framework
+langchain
+langchain-core
+langgraph
+
+# OpenAI Integration
+langchain-openai
+openai
+langchain-groq==1.2.1
+# Tavily Search Tool
+langchain-tavily
+tavily-python
+
+# BeautifulSoup and Web Scraping
+beautifulsoup4
+requests
+lxml
+
+# Environment Variables
+python-dotenv
+
+# Data Validation and Structured Output
+pydantic
+
+# Token Management
+tiktoken
+
+# Terminal Output
+rich
+
+# Optional Dependencies
+# langchain-classic
+# langsmith

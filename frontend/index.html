@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multi-Agent Research</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/script.js" defer></script>
+</head>
+<body>
+  <header><div class="header-inner"><div class="brand"><span class="logo" aria-hidden="true">R</span> Research Studio</div><span class="tag">Multi-agent system</span></div></header>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">AI RESEARCH ASSISTANT</p>
+      <h1>Research any topic.</h1>
+      <p class="subtitle">Search the web, explore sources, and generate a reviewed research report.</p>
+    </section>
+    <form id="research-form" class="panel input-panel">
+      <label for="topic">Research topic</label>
+      <textarea id="topic" rows="3" maxlength="2000" required placeholder="e.g. Latest walk-in interviews in Indore"></textarea>
+      <div class="form-bottom"><span class="muted">Powered by Gemini, Tavily and BeautifulSoup</span><button id="submit" type="submit">Start research <span aria-hidden="true">→</span></button></div>
+    </form>
+    <section class="workflow" aria-label="Research workflow">
+      <div><span>01</span><strong>Search</strong><small>Tavily</small></div>
+      <div><span>02</span><strong>Read</strong><small>BeautifulSoup</small></div>
+      <div><span>03</span><strong>Write</strong><small>LCEL writer</small></div>
+      <div><span>04</span><strong>Review</strong><small>LCEL critic</small></div>
+    </section>
+    <div id="status" class="status" role="status" aria-live="polite" hidden><span class="spinner" aria-hidden="true"></span><span id="status-text"></span></div>
+    <p id="error" class="error" role="alert" hidden></p>
+    <section id="results" hidden>
+      <div class="results-heading"><div><p class="eyebrow">RESEARCH RESULTS</p><h2 id="result-topic"></h2></div><button id="copy" type="button" class="secondary">Copy report</button></div>
+      <div class="result-grid">
+        <article class="panel report"><h3>Research report</h3><div id="report" class="output"></div></article>
+        <aside class="panel feedback"><h3>Critic feedback</h3><div id="feedback" class="output"></div></aside>
+      </div>
+      <details class="panel"><summary>Search results</summary><div id="search-results" class="output"></div></details>
+      <details class="panel"><summary>Extracted website content</summary><div id="scraped-content" class="output"></div></details>
+    </section>
+    <footer>AI-generated research may contain errors. Verify important claims against original sources.</footer>
+  </main>
+</body>
+</html>
